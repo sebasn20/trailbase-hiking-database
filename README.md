@@ -1,6 +1,6 @@
 # TrailBase: Hiking Database
 
-A relational database for a hiking platform. Hikers log the parks and trails they visit, the hikes they take, and the wildlife they spot along the way. Built in MySQL as a group project 
+A relational database for a hiking platform. Hikers log the parks and trails they visit, the hikes they take, and the wildlife they spot along the way. Built in MySQL as a group project.
 
 ## What it includes
 
